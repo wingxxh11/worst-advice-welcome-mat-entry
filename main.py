@@ -24,7 +24,7 @@ def main() -> None:
     # host-reversal reframe landing on the final words.
     for token in ("'Always leave a spare key with a neighbour,'",
                   "watered my plants for 3 weeks",
-                  "changed the locks"):
+                  "changed the locks", "welcome mat"):
         assert token in TEXT
     assert TEXT.endswith("left me a welcome mat.")
     os.makedirs("/output", exist_ok=True)
